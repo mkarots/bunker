@@ -1,0 +1,27 @@
+# Exploratory spikes & local reference docs
+spike/
+spike-rs/
+docs/*.pdf
+ROADMAP.md
+dev_experience.md
+
+# Local IDE / editor config
+.clangd
+.DS_Store
+
+# Build outputs & binaries
+bin/
+/bunker
+/bunkerd
+/bunker-vm
+/bunker-guest-init
+*.test
+*.out
+coverage.*
+
+# Local runtime state
+*.db
+*.db-wal
+*.db-shm
+*.sock
+*.ext4
